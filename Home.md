@@ -5,10 +5,20 @@ LET'S GIT STARTED
 <h3 align="center">
 Skupinsko delo
 </h3>
-
 <p align="center">
 18. skupina
+
+
+# Izbira teme: Uporaba umetne inteligence pri izobraževanju
+
+## Zakaj smo izbrali to temo?
+Uporaba umetne inteligence (UI) v izobraževanju postaja vedno bolj pomembna, saj ponuja priložnosti za preoblikovanje učnih procesov, prilagajanje posameznim učencem ter izboljšanje kakovosti poučevanja. Z izbranimi raziskovalnimi področji smo želeli:
+- Razumeti, kako lahko UI podpira personalizirano učenje in prilagodljive učne metode.
+- Preučiti vpliv UI na razvoj kompetenc prihodnosti, kot so kritično mišljenje in reševanje kompleksnih problemov.
+- Raziskati, kako UI omogoča vključevanje otrok s posebnimi potrebami ter spodbujanje kreativnosti.
+
 </p>
+
 
 
 <h2>Opis članov skupine</h3>
