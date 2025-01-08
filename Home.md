@@ -24,19 +24,63 @@ Uporaba umetne inteligence (UI) v izobraževanju postaja vedno bolj pomembna, sa
 <h2>Opis članov skupine</h3>
 
 <br>
+<br>
+<br>
 
+---
 
 *Nick Selič*
 
-> Born in Celje...from Celje
-<br>
+> https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://music.apple.com/us/album/gnx/1781270319&ved=2ahUKEwji8eX63OaKAxV0hv0HHcsdNvUQFnoECBkQAQ&usg=AOvVaw2gTLz-l4oXPc_SUmKkyght
 
-
->Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
-> Lorem Ipsum comes from a latin text written in 45BC by Roman statesman, lawyer, scholar, and philosopher, Marcus Tullius Cicero. The text is titled "de Finibus Bonorum et Malorum" which means "The Extremes of Good and Evil". The most common form of Lorem ipsum is the following:
+---
 
 <br>
 
+## Moj prispevek k projektu
+
+<br>
+
+### 1. Ustvaritev github repositorija.
+Skupaj s Patricjo sva med vajami preko njenega GitHub profila "Trishaxy" ustvari GitHub repository group18. Nato sva ustvarila začetni dokument in ustvarila discord skupino za komunikacijo z ostalimi clani skupine.
+
+<br>
+
+### 2. Mikro seminarska naloga v .md
+Naredil sem seminarsko nalogo v skriptanemu jeziku markdown.
+Naslov naloge je UPORABA UMETNE INTELIGENCE PRI IZOBRAZEVANJU.
+
+<br>
+
+### 3. Figma
+Za zacetek spletne strani sem v sigma oblikoval "tab" kateri mi je bil določen, da sem se kasneje lahko lotil izdelave spletne strani.
+
+<br>
+
+### 4. Spletna stran
+Dopolnjevanje in izpopolnjevanje strani  
+- Pri razvoju dejanske spletne strani sem posodobil in izboljšal izgled, da bi bila bolj estetsko privlačna in uporabniku prijazna.  
+- Dodal sem besedila in slike za vse relevantne dele strani.  
+- Izboljšal sem animacije, da bi stran delovala bolj interaktivno in privlačno za obiskovalce.
+
+<br>
+
+### 5. Dark mode 
+Implementiral sem gumb kateri je stran spremenil temo iz svetlega v temen nacij. To je pomenila zamenjava ozadja prav tako pa pisave da pisava ni postala nevidna oz zlita z temnim zadnjem.
+
+<br>
+
+### 6. Optimizacija spletne strani in JS 
+Ko je bila stran koncana od vseh elanov sem stran se optimiziral in dodaj JS animacije za lepsi prehod med kliki, dodal hover animacije prav tako pa animacije za slike.
+
+<br>
+
+### 7. Ocena projektne organizacije  
+Pri drugi skupini sem ocenil njiov nacrt v figmi in samo spletno stran ter razlike in nerazlike med njima.
+
+<br>
+
+***
 ***
 
 # Analina Štih
