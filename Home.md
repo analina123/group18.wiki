@@ -29,35 +29,34 @@ Skupinsko delo
 
 ***
 
-*Analina Štih*
+# Analina Štih
+> **Iz Ptuja, stara 19 let.**
 
-> Iz Ptuja, stara 19 let.
+---
 
-<br>
+## Moj prispevek k projektu
 
-> Moj prispevek k projektu
-*Priprava strani na GitHubu* 
-   Najprej sem ustvarila svoj del projekta na GitHubu, kjer sem organizirala osnovno strukturo datotek in poskrbela za jasno dokumentacijo.
+### 1. Priprava strani na GitHubu  
+Najprej sem ustvarila svoj del projekta na GitHubu.
 
-**Oblikovanje v Figmi**  
-   Na začetku sem izdelala približen izgled strani v Figmi, s poudarkom na osnovnem dizajnu domače strani in uvodnem delu.
+### 2. Oblikovanje v Figmi  
+Na začetku sem izdelala približen izgled strani v Figmi, s poudarkom na osnovnem dizajnu domače strani in uvodnem delu.
 
-**Dopolnjevanje in izpopolnjevanje strani**  
-   - Pri razvoju dejanske spletne strani sem posodobila in izboljšala izgled, da bi bila bolj estetsko privlačna in uporabniku prijazna.  
-   - Dodala sem besedila in slike za vse relevantne dele strani.  
-   - Izboljšala sem animacije, da bi stran delovala bolj interaktivno in privlačno za obiskovalce.
+### 3. Dopolnjevanje in izpopolnjevanje strani  
+- Pri razvoju dejanske spletne strani sem posodobila in izboljšala izgled, da bi bila bolj estetsko privlačna in uporabniku prijazna.  
+- Dodala sem besedila in slike za vse relevantne dele strani.  
+- Izboljšala sem animacije, da bi stran delovala bolj interaktivno in privlačno za obiskovalce.
 
-**Funkcionalnost Cookie Clicker**  
-   Implementirala sem mini igro *Cookie Clicker*, ki je dodala zabavno in interaktivno komponento na našo stran.
+### 4. Funkcionalnost Cookie Clicker  
+Implementirala sem mini igro *Cookie Clicker*, ki je dodala zabavno in interaktivno komponento na našo stran.
 
-**Prevzem vloge leaderja**  
-   Zaradi odhoda prejšnjega vodje GitHub projekta je bila ta vloga predana meni. Kot nova vodja sem:  
-   - Prevzela odgovornost za usmerjanje skupine.  
-   - Izpopolnila določene dele projekta, da bi izboljšala njegovo kakovost in funkcionalnost.
+### 5. Prevzem vloge leaderja  
+Zaradi odhoda prejšnjega vodje GitHub projekta je bila ta vloga predana meni. Kot nova vodja sem:  
+- Prevzela odgovornost za usmerjanje skupine.  
+- Izpopolnila določene dele projekta, da bi izboljšala njegovo kakovost in funkcionalnost.
 
-**Ocena projektne organizacije**  
-   Pri predaji naloge iz strani druge skupine sem ocenila njihovo projektno organizacijo in podala povratne informacije za izboljšave.
-
+### 6. Ocena projektne organizacije  
+Pri predaji naloge iz strani druge skupine sem ocenila njihovo projektno organizacijo in podala povratne informacije za izboljšave.
 <br>
 
 ***
