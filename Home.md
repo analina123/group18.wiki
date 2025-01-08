@@ -31,10 +31,32 @@ Skupinsko delo
 
 *Analina Štih*
 
-> type sm random shit
+> Iz Ptuja, stara 19 let.
+
 <br>
 
->It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
+> Moj prispevek k projektu
+*Priprava strani na GitHubu* 
+   Najprej sem ustvarila svoj del projekta na GitHubu, kjer sem organizirala osnovno strukturo datotek in poskrbela za jasno dokumentacijo.
+
+**Oblikovanje v Figmi**  
+   Na začetku sem izdelala približen izgled strani v Figmi, s poudarkom na osnovnem dizajnu domače strani in uvodnem delu.
+
+**Dopolnjevanje in izpopolnjevanje strani**  
+   - Pri razvoju dejanske spletne strani sem posodobila in izboljšala izgled, da bi bila bolj estetsko privlačna in uporabniku prijazna.  
+   - Dodala sem besedila in slike za vse relevantne dele strani.  
+   - Izboljšala sem animacije, da bi stran delovala bolj interaktivno in privlačno za obiskovalce.
+
+**Funkcionalnost Cookie Clicker**  
+   Implementirala sem mini igro *Cookie Clicker*, ki je dodala zabavno in interaktivno komponento na našo stran.
+
+**Prevzem vloge leaderja**  
+   Zaradi odhoda prejšnjega vodje GitHub projekta je bila ta vloga predana meni. Kot nova vodja sem:  
+   - Prevzela odgovornost za usmerjanje skupine.  
+   - Izpopolnila določene dele projekta, da bi izboljšala njegovo kakovost in funkcionalnost.
+
+**Ocena projektne organizacije**  
+   Pri predaji naloge iz strani druge skupine sem ocenila njihovo projektno organizacijo in podala povratne informacije za izboljšave.
 
 <br>
 
